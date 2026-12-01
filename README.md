@@ -19,6 +19,12 @@
 <br>
 
 - Your ⭐ and follows are the biggest support to me.
+- Card, Apple Pay or Google Pay: scan the code with your phone, or click the button to open the Stripe donation page and choose any amount.
+
+  <a href="https://donate.stripe.com/7sY4gz7qeeNY0xyfeXdnW00"><img src="_img/donate/qr_7sY4gz7qeeNY0xyfeXdnW00.png" width="160" alt="QR code of the Stripe donation page"></a>
+
+  [![Donate with card via Stripe](https://img.shields.io/badge/Donate-Card%20via%20Stripe-635bff?logo=stripe&logoColor=white)](https://donate.stripe.com/7sY4gz7qeeNY0xyfeXdnW00)
+
 - Cryptocurrency: scan a code with your wallet, or copy the address from the box next to it. After pasting, compare the first and last six characters. The same addresses are listed at <https://play.ssf.network/donate>.
 
 <!-- donate:start (written by scripts/gen-donate.mjs of the website's sources: change an address there, never here) -->
