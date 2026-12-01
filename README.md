@@ -1,5 +1,9 @@
 ✨ In a world that hums a tune I cannot echo, I am a silent cat slipping through unseen alleys. My fur bears muted tales, each mark a shadowed whisper. Cast adrift from familiar confines, I wander the night, meeting fleeting reflections in fellow strays, seeking an end.
 
+- 🍎 **Play Windows games on your Mac**: [play.ssf.network](https://play.ssf.network)
+- 🛡️ **A Linux OS built to resist censorship**: [nixos.ssf.network](https://nixos.ssf.network)
+- 🎮 **Starry Sky Chronicle**: you're the president now. What will you do? [Play in your browser →](https://eztakesin.github.io/starry-sky-chronicle/play.html)
+
 <p align="center">
 <a href="https://github-readme-stats-one-bice.vercel.app/api?username=eztakesin&show_icons=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER&bg_color=5bcefa&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&hide_border=true&border_radius=14" target="_blank">
   <img src="https://github-readme-stats-one-bice.vercel.app/api?username=eztakesin&show_icons=true&include_all_commits=true&role=OWNER,ORGANIZATION_MEMBER&bg_color=5bcefa&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&hide_border=true&border_radius=14" alt="yuzukicat's GitHub stats" height="185px">
